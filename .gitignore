@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+
+# Reader outputs (release archive) and everything main.py and figures.py write
+outputs/
+results/
+
+# Downloaded or built by prepare_data.py (not redistributed); the shipped inputs are listed in README.md
+data/raw/*
+!data/raw/clinc150/
+data/raw/clinc150/*
+!data/raw/clinc150/few_shot.json
+!data/raw/banking77_oos/
+data/raw/banking77_oos/*
+!data/raw/banking77_oos/few_shot.json
+data/processed/scifact/
+data/processed/anli/
+data/processed/ambient/
+data/processed/rostd/
+data/processed/hwu64/
+data/processed/climatefever/
+data/processed/squad2/
+
+# Local working files, not part of the release
+.local/
+paper/
+AGENTS.md
+CLAUDE.md
+.claude/
+.mcp.json

@@ -1,0 +1,604 @@
+{
+  "train": [
+    [
+      "what expression would i use to say i love you if i were an italian",
+      "translate"
+    ],
+    [
+      "i need $20000 transferred from my savings to my checking",
+      "transfer"
+    ],
+    [
+      "please set a 4 minute timer",
+      "timer"
+    ],
+    [
+      "what is the meaning of realism",
+      "definition"
+    ],
+    [
+      "does life have meaning",
+      "meaning_of_life"
+    ],
+    [
+      "how to create a new aaa insurance plan",
+      "insurance_change"
+    ],
+    [
+      "i need help finding my mobile phone",
+      "find_phone"
+    ],
+    [
+      "does ireland have any travel alerts i should be aware of",
+      "travel_alert"
+    ],
+    [
+      "how do i put in a pto request for the first to the ninth",
+      "pto_request"
+    ],
+    [
+      "what steps should i take to improve my credit score",
+      "improve_credit_score"
+    ],
+    [
+      "lets hear an interesting fact about funko pops",
+      "fun_fact"
+    ],
+    [
+      "adjust your language setting to english",
+      "change_language"
+    ],
+    [
+      "on what date do i get paid",
+      "payday"
+    ],
+    [
+      "tell me about today weather",
+      "replacement_card_duration"
+    ],
+    [
+      "what time is it in punta gorda, florida",
+      "time"
+    ],
+    [
+      "when will my application for my credit card be processed",
+      "application_status"
+    ],
+    [
+      "what is the projected time frame for the flight to land",
+      "flight_status"
+    ],
+    [
+      "please flip a coin and tell me what side it lands on",
+      "flip_coin"
+    ],
+    [
+      "please change the name you refer to me by",
+      "change_user_name"
+    ],
+    [
+      "where is your place of origin",
+      "where_are_you_from"
+    ],
+    [
+      "delete fries from shopping list",
+      "shopping_list_update"
+    ],
+    [
+      "what things can you help me with exactly",
+      "what_can_i_ask_you"
+    ],
+    [
+      "i don't know the answer",
+      "maybe"
+    ],
+    [
+      "how do i change a car's oil",
+      "oil_change_how"
+    ],
+    [
+      "you need to call the melt in lakewood for a table for at 2:00, monday, the first week in march",
+      "restaurant_reservation"
+    ],
+    [
+      "savings account balance at chase bank please",
+      "balance"
+    ],
+    [
+      "verify that i have reservations at chilis for john doe",
+      "confirm_reservation"
+    ],
+    [
+      "can you block my chase account right away please",
+      "freeze_account"
+    ],
+    [
+      "ways to transfer my 401k",
+      "rollover_401k"
+    ],
+    [
+      "who formed you",
+      "who_made_you"
+    ],
+    [
+      "estimated time to airport from current location, la",
+      "distance"
+    ],
+    [
+      "you refer to me as what",
+      "user_name"
+    ],
+    [
+      "timezone of cuba",
+      "timezone"
+    ],
+    [
+      "go past this song",
+      "next_song"
+    ],
+    [
+      "before i make my mastercard payment can you tell me what i've recently charged on it",
+      "transactions"
+    ],
+    [
+      "can you suggest a restaurant for me to eat tonight",
+      "restaurant_suggestion"
+    ],
+    [
+      "how high are the rewards on my discover card",
+      "rewards_balance"
+    ],
+    [
+      "i want to pay my bill, please",
+      "pay_bill"
+    ],
+    [
+      "how much did i spend at restaurants last week",
+      "spending_history"
+    ],
+    [
+      "have they approved my vacation request yet",
+      "pto_request_status"
+    ],
+    [
+      "how do i look up my credit score",
+      "credit_score"
+    ],
+    [
+      "how can i apply for a discover card",
+      "new_card"
+    ],
+    [
+      "locate lost luggage from flight america airlines in o'hare",
+      "lost_luggage"
+    ],
+    [
+      "i didn't hear you please repeat",
+      "repeat"
+    ],
+    [
+      "what kind of mileage do i get out of gas",
+      "mpg"
+    ],
+    [
+      "when should i change my car oil",
+      "oil_change_when"
+    ],
+    [
+      "yep",
+      "yes"
+    ],
+    [
+      "can you give me some suggestions to go site seeing when i get there",
+      "travel_suggestion"
+    ],
+    [
+      "what do my health benefits consist of",
+      "insurance"
+    ],
+    [
+      "i need to add the chore of vacuuming to my task list",
+      "todo_list_update"
+    ],
+    [
+      "tell me my reminders",
+      "reminder"
+    ],
+    [
+      "can you slow your speaking down",
+      "change_speed"
+    ],
+    [
+      "how's the air pressure in my tires",
+      "tire_pressure"
+    ],
+    [
+      "no, that's incorrect",
+      "no"
+    ],
+    [
+      "is the apr on my credit card good",
+      "apr"
+    ],
+    [
+      "what's the nutritional info for spaghetti",
+      "nutrition_info"
+    ],
+    [
+      "does my calendar have anything for january 1st",
+      "calendar"
+    ],
+    [
+      "book an uber for 6 people to go to the movies",
+      "uber"
+    ],
+    [
+      "what is 7 x 7",
+      "calculator"
+    ],
+    [
+      "i would like to know what today's date is",
+      "date"
+    ],
+    [
+      "if i fly american to los angeles, how many carry ons am i allowed",
+      "carry_on"
+    ],
+    [
+      "have i used half of my days off yet",
+      "pto_used"
+    ],
+    [
+      "my car needs to be brought for maintenance",
+      "schedule_maintenance"
+    ],
+    [
+      "im going to be in canada from august 10th until august 12th",
+      "travel_notification"
+    ],
+    [
+      "please link with my phone",
+      "sync_device"
+    ],
+    [
+      "you have been a big help, thank you so much",
+      "thank_you"
+    ],
+    [
+      "will you roll a d20",
+      "roll_dice"
+    ],
+    [
+      "jello should stay in the fridge for how long",
+      "food_last"
+    ],
+    [
+      "how long will the turkey take to cook",
+      "cook_time"
+    ],
+    [
+      "remind me to call my mother saturday morning",
+      "reminder_update"
+    ],
+    [
+      "immediately the credit card company must be told that i lost my card from them",
+      "report_lost_card"
+    ],
+    [
+      "what about changing the sugar for baking soda",
+      "ingredient_substitution"
+    ],
+    [
+      "place a phone call to yiming",
+      "make_call"
+    ],
+    [
+      "wake me up at noon tomorrow",
+      "alarm"
+    ],
+    [
+      "what are the things that i have for today",
+      "todo_list"
+    ],
+    [
+      "use a different accent",
+      "change_accent"
+    ],
+    [
+      "where can i locate my w2 so i can do my taxes",
+      "w2"
+    ],
+    [
+      "when should i pay my bill by",
+      "bill_due"
+    ],
+    [
+      "can you provide me the calories in the smoothie",
+      "calories"
+    ],
+    [
+      "let my credit card company know that my card split in half",
+      "damaged_card"
+    ],
+    [
+      "do people like the donuts at tgi",
+      "restaurant_reviews"
+    ],
+    [
+      "where can i see the routing number for bmo",
+      "routing"
+    ],
+    [
+      "what type of pet do you have",
+      "do_you_have_pets"
+    ],
+    [
+      "i want to know if there is meeting room available at 8",
+      "schedule_meeting"
+    ],
+    [
+      "what kind of gasoline can this car take",
+      "gas_type"
+    ],
+    [
+      "do i need a socket converter if i'm going to mexico",
+      "plug_type"
+    ],
+    [
+      "tell me the status of my tires and when i need to replace them",
+      "tire_change"
+    ],
+    [
+      "how many pesos can i get for one dollar",
+      "exchange_rate"
+    ],
+    [
+      "when is the upcoming holiday, please",
+      "next_holiday"
+    ],
+    [
+      "raise the volume to 4 please",
+      "change_volume"
+    ],
+    [
+      "who is your employeer",
+      "who_do_you_work_for"
+    ],
+    [
+      "how high is my credit limit for my old navy card",
+      "credit_limit"
+    ],
+    [
+      "do you know how long of a wait it will be",
+      "how_busy"
+    ],
+    [
+      "can i make a reservation for redrobin",
+      "accept_reservations"
+    ],
+    [
+      "can you find my package in transit",
+      "order_status"
+    ],
+    [
+      "how do i change my pin for number for my abc bank account",
+      "pin_change"
+    ],
+    [
+      "syonara, ai device!",
+      "goodbye"
+    ],
+    [
+      "why is there a hold on my american saving bank account",
+      "account_blocked"
+    ],
+    [
+      "which song is playing",
+      "what_song"
+    ],
+    [
+      "are there any transaction fees associated with my chase card if i am in tokyo",
+      "international_fees"
+    ],
+    [
+      "tell me when my car last had its oil changed",
+      "last_maintenance"
+    ],
+    [
+      "when is today's meeting with john",
+      "meeting_schedule"
+    ],
+    [
+      "what do you put in chicken noodle casserole",
+      "ingredients_list"
+    ],
+    [
+      "i'm afraid this charge on my account is fraud",
+      "report_fraud"
+    ],
+    [
+      "how many centimeters are in an inch",
+      "measurement_conversion"
+    ],
+    [
+      "can you please turn on my furnace",
+      "smart_home"
+    ],
+    [
+      "i need a bed in brownsburg near walmart from apil 4th until the 5th",
+      "book_hotel"
+    ],
+    [
+      "check maps for my location",
+      "current_location"
+    ],
+    [
+      "what are the conditions like in orlando",
+      "weather"
+    ],
+    [
+      "how much are my state taxes",
+      "taxes"
+    ],
+    [
+      "what's the minimum i owe on the car payment",
+      "min_payment"
+    ],
+    [
+      "change to whisper mode",
+      "whisper_mode"
+    ],
+    [
+      "please cancel what you are doing, i've changed my mind",
+      "cancel"
+    ],
+    [
+      "to visit cambodia, do i need an international visa",
+      "international_visa"
+    ],
+    [
+      "are there any specific shots i should get before traveling to england",
+      "vaccines"
+    ],
+    [
+      "what is my vacation schedule look like",
+      "pto_balance"
+    ],
+    [
+      "i'm at home, so where is the closest starbucks",
+      "directions"
+    ],
+    [
+      "what is the spelling of potato",
+      "spelling"
+    ],
+    [
+      "how's everything",
+      "greeting"
+    ],
+    [
+      "make the settings go back to the original",
+      "reset_settings"
+    ],
+    [
+      "what's your full name",
+      "what_is_your_name"
+    ],
+    [
+      "do a websearch for direct deposit set up",
+      "direct_deposit"
+    ],
+    [
+      "i want to know my interest rate",
+      "interest_rate"
+    ],
+    [
+      "can you see if i can get a higher limit on my discovery card",
+      "credit_limit_change"
+    ],
+    [
+      "what kinds of things are you into",
+      "what_are_your_hobbies"
+    ],
+    [
+      "what's the cheapest fares from lax to sfo for round trip flights leaving april 1st and returning april 7th",
+      "book_flight"
+    ],
+    [
+      "would you let me know what is on my shopping list",
+      "shopping_list"
+    ],
+    [
+      "can you text elizabeth and tell them i forgot to bring drinks",
+      "text"
+    ],
+    [
+      "the bill for water and electricity is how much",
+      "bill_balance"
+    ],
+    [
+      "tell lydia and laura where i am located",
+      "share_location"
+    ],
+    [
+      "i am ready now to cash in on the many credit card points i have saved up",
+      "redeem_rewards"
+    ],
+    [
+      "can i get some music by three six mafia in here",
+      "play_music"
+    ],
+    [
+      "add my dentist appointment to the calendar",
+      "calendar_update"
+    ],
+    [
+      "may i know if you are a real person or an ai",
+      "are_you_a_bot"
+    ],
+    [
+      "what level is my gas tank at",
+      "gas"
+    ],
+    [
+      "how long til my visa card expires",
+      "expiration_date"
+    ],
+    [
+      "insert what i am listening to into my jazz playlist",
+      "update_playlist"
+    ],
+    [
+      "remove my reservation at outback for timmy",
+      "cancel_reservation"
+    ],
+    [
+      "please, recite to me some good one liners",
+      "tell_joke"
+    ],
+    [
+      "rename yourself to betty",
+      "change_ai_name"
+    ],
+    [
+      "what is your birthday again",
+      "how_old_are_you"
+    ],
+    [
+      "i want to reserve a convertible from july 2nd through july 18th for los angeles",
+      "car_rental"
+    ],
+    [
+      "what do i do if my car battery is dead",
+      "jump_start"
+    ],
+    [
+      "can you give me a french dinner suggestion",
+      "meal_suggestion"
+    ],
+    [
+      "whats the best way to roast a chicken",
+      "recipe"
+    ],
+    [
+      "can you tell me what my total income is for the pay period",
+      "income"
+    ],
+    [
+      "can you please order me more plastic bags",
+      "order"
+    ],
+    [
+      "is there any traffic congestion on my way to the closest whole foods",
+      "traffic"
+    ],
+    [
+      "what is the process to get some more checkbooks mailed to me",
+      "order_checks"
+    ],
+    [
+      "why did my card not get accepted",
+      "card_declined"
+    ]
+  ]
+}

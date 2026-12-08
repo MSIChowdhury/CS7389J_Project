@@ -1,0 +1,8 @@
+.git
+.env
+.local
+data
+outputs
+results
+paper
+**/__pycache__

@@ -1,0 +1,204 @@
+{
+  "train": [
+    [
+      "transfer unable to be completed, states 'declined'",
+      "Refund_not_showing_up"
+    ],
+    [
+      "what is the charge for using a top up card in the us?",
+      "activate_my_card"
+    ],
+    [
+      "will i be sent a new card before mine expires?",
+      "apple_pay_or_google_pay"
+    ],
+    [
+      "can i have my account add money automatically in certain intervals?",
+      "automatic_top_up"
+    ],
+    [
+      "why did my credit card get declined for top up?",
+      "balance_not_updated_after_bank_transfer"
+    ],
+    [
+      "what caused my top-up to be returned?",
+      "balance_not_updated_after_cheque_or_cash_deposit"
+    ],
+    [
+      "please tell me how to change my pin.",
+      "beneficiary_not_allowed"
+    ],
+    [
+      "how long does it take for a top up to be approved?",
+      "cancel_transfer"
+    ],
+    [
+      "why am i being charge a fee when using an atm?",
+      "card_about_to_expire"
+    ],
+    [
+      "where is the tracking number for the card?",
+      "card_arrival"
+    ],
+    [
+      "i found my card, how can i use it again?",
+      "card_linking"
+    ],
+    [
+      "the app is showing that i received alot more money than i actually received from the atm. this occurred earlier today.",
+      "card_payment_fee_charged"
+    ],
+    [
+      "my balance has not changed, despite depositing a cheque",
+      "card_payment_not_recognised"
+    ],
+    [
+      "the amount of exchange was not correct for the item i bought.",
+      "card_payment_wrong_exchange_rate"
+    ],
+    [
+      "what are the steps that i need to take to activate a new card?",
+      "cash_withdrawal_charge"
+    ],
+    [
+      "bank transfer to account did not show up, please help?",
+      "cash_withdrawal_not_recognised"
+    ],
+    [
+      "the card payment didn't work",
+      "change_pin"
+    ],
+    [
+      "how can i verify my identity?",
+      "country_support"
+    ],
+    [
+      "i requested a refund directly from the seller but i still don't have it. i just want you to send me my money back. i did what you said to do and i still don't have it.",
+      "declined_card_payment"
+    ],
+    [
+      "i don't have a password.",
+      "declined_cash_withdrawal"
+    ],
+    [
+      "hello. how do i go about getting a refund of an item i bought ? i want to cancel the payment since i have not received the item yet.",
+      "declined_transfer"
+    ],
+    [
+      "is there a list of atms that take this card?",
+      "direct_debit_payment_not_recognised"
+    ],
+    [
+      "what steps do i do to transfer money using my credit card?",
+      "disposable_card_limits"
+    ],
+    [
+      "i did not charge my account for that transaction.  that's an error.",
+      "edit_personal_details"
+    ],
+    [
+      "my identity has been stolen. i still have my physical card but there are charges i didn't make on my account. how do i cancel this card or dispute the charges?",
+      "exchange_charge"
+    ],
+    [
+      "when i was in a restaurant today my card was declined and payment wouldn't go through and i need help. can you fix this?",
+      "exchange_via_app"
+    ],
+    [
+      "why has another fee been placed on my statement?",
+      "extra_charge_on_statement"
+    ],
+    [
+      "i want to get my salary deposited as pesos?",
+      "failed_transfer"
+    ],
+    [
+      "are eur exchanges allowed?",
+      "fiat_currency_support"
+    ],
+    [
+      "do i need to verify my top-up card?",
+      "getting_spare_card"
+    ],
+    [
+      "why is my payment still pending?",
+      "lost_or_stolen_phone"
+    ],
+    [
+      "help me please, i need to top up cash.",
+      "order_physical_card"
+    ],
+    [
+      "why was my withdrawal declined",
+      "pending_card_payment"
+    ],
+    [
+      "how long does it take for a pending cash withdrawal?",
+      "pending_cash_withdrawal"
+    ],
+    [
+      "how much do i need to pay for a transfer?",
+      "pending_top_up"
+    ],
+    [
+      "i tried to make a purchase in the store but my card was declined.",
+      "pending_transfer"
+    ],
+    [
+      "my phone has been stolen.  how can i make sure no one uses my account from it?",
+      "request_refund"
+    ],
+    [
+      "how long does it take for the money to show up in my account?",
+      "reverted_card_payment?"
+    ],
+    [
+      "i'm still waiting for my transaction.",
+      "supported_cards_and_currencies"
+    ],
+    [
+      "am i able to order a disposable virtual card?",
+      "top_up_failed"
+    ],
+    [
+      "in what places can i use my card?",
+      "top_up_reverted"
+    ],
+    [
+      "the atm ate my card; how do i get a new one?",
+      "transaction_charged_twice"
+    ],
+    [
+      "i cant transfer money into my account",
+      "transfer_fee_charged"
+    ],
+    [
+      "i have been charged a fee that i didn't know about. why have you charged me extra for card payments?",
+      "transfer_not_received_by_recipient"
+    ],
+    [
+      "is there a way to tell where the money came from?",
+      "transfer_timing"
+    ],
+    [
+      "i want to transfer money. how do i do that for my account?",
+      "verify_top_up"
+    ],
+    [
+      "how do i find my new pin?",
+      "visa_or_mastercard"
+    ],
+    [
+      "how can i change my account details?",
+      "why_verify_identity"
+    ],
+    [
+      "is there any amount in which i would get cut off from topping up?",
+      "wrong_amount_of_cash_received"
+    ],
+    [
+      "can i use my virtual card for recurring monthly payments?",
+      "wrong_exchange_rate_for_cash_withdrawal"
+    ]
+  ]
+}

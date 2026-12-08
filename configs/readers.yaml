@@ -1,0 +1,23 @@
+# Reader LLMs (report Section 4.4 and Appendix B). Every checkpoint is pinned to a revision; download it before running
+# (python run_reader.py --download --reader NAME). FP8: the RedHatAI and Granite 4.2 checkpoints are stored in FP8, the
+# others are quantized to FP8 when loaded. per_input: 1 input per vLLM call, as the report's runs of the 3 main readers
+# (GPU results depend on the batch).
+sampling: {samples: 8, temperature: 0.8, max_tokens: 96, seed: 42, smoothing: 0.01}
+serving: {max_model_len: 4096, gpu_memory_utilization: 0.75, max_num_seqs: 8, enforce_eager: true, dtype: bfloat16,
+          chat_template_date: 26 Jul 2024}
+readers:
+  gemma3: {checkpoint: RedHatAI/gemma-3-27b-it-FP8-dynamic, revision: 306078afe860ef87821018f28078ecf762f31455, per_input: true}
+  olmo2: {checkpoint: allenai/OLMo-2-0325-32B-Instruct, revision: b96024342a77a69aa0dda815c3454a671f477463,
+          online_quantization: true, per_input: true}
+  granite4: {checkpoint: ibm-granite/granite-4.0-h-small, revision: b8c0982bab7fde4eb48110f5a069527c008fab39,
+             online_quantization: true, per_input: true}
+  granite42: {checkpoint: ibm-granite/granite-4.2-30b-fp8, revision: bee6d7463fd7064455f59ac480a3fcdcae5cb801,
+              chat_template_kwargs: {enable_thinking: false},
+              quant_config_drop: [scale_dtype, zp_dtype]}  # null keys of a newer compressed-tensors format
+  mistral: {checkpoint: mistralai/Mistral-Small-3.2-24B-Instruct-2506, revision: 95a6d26c4bfb886c58daf9d3f7332c857cb27b43,
+            online_quantization: true, tokenizer_mode: mistral, config_format: hf, load_format: safetensors,
+            limit_mm_per_prompt: {image: 0}}
+  llama70b: {checkpoint: RedHatAI/Llama-3.3-70B-Instruct-FP8-dynamic, revision: f50dbad2c84590ca17dc51e207c34321b65ff14b,
+             tensor_parallel: 2, max_num_seqs: 64}  # needs both GPUs
+  nemotron: {checkpoint: nvidia/NVIDIA-Nemotron-Nano-9B-v2, revision: 6533e8de2c68e4536bf7c411d7a3ce5734111476,
+             online_quantization: true, max_num_seqs: 64, trust_remote_code: true}  # loads only with its own model code

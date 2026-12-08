@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the report."
+title: "Answer, Ask or Abstain When the Costs Are Unknown"
+type: software
+authors:
+  - family-names: Chowdhury
+    given-names: MD Sameer Iqbal
+    affiliation: Texas State University
+  - family-names: Shuvo
+    given-names: Sawgat Ahmed
+    affiliation: Texas State University
+license: MIT
+repository-code: "https://github.com/MSIChowdhury/CS7389J_Project"
+preferred-citation:
+  type: report
+  title: "Answer, Ask or Abstain When the Costs Are Unknown"
+  authors:
+    - family-names: Chowdhury
+      given-names: MD Sameer Iqbal
+    - family-names: Shuvo
+      given-names: Sawgat Ahmed
+  institution:
+    name: Texas State University
+  year: 2026
+  notes: "CS 7389J course project report"

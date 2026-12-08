@@ -1,0 +1,19 @@
+services:
+  aaa:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: aaa:latest
+    gpus: all
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - hf-cache:/root/.cache/huggingface
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+      HF_HUB_DISABLE_XET: "1"
+    shm_size: "8gb"
+    mem_limit: 64g  # 1 reader per GPU peaks near 30 GB of RAM; the cap protects other processes on a shared machine
+    memswap_limit: 64g
+volumes:
+  hf-cache:
